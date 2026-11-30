@@ -11,11 +11,11 @@ Flutter Auto Localizer automates the entire i18n workflow: extract strings, tran
 
 ---
 
-## 🎬 Demo
+## 🎬 Workflow overview
 
-![Demo GIF](images/demo.gif)
+![Flutter Auto Localizer workflow](docs/images/flutter-auto-localizer-workflow.svg)
 
-*Extract strings → Translate → Switch languages - all automated!*
+*Extract strings → Select target languages → Translate and sync ARB files → Generate localization setup.*
 
 ---
 
@@ -275,3 +275,6 @@ MIT License - Feel free to use in personal and commercial projects.
 **Made with ❤️ for Flutter Developers**
 
 *If this extension saves you time, consider giving it a ⭐ on GitHub!*
+
+
+> **Visual guide:** The image below is a workflow illustration derived from the extension commands and source modules; it is not a captured VS Code screen recording.

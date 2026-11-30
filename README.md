@@ -11,11 +11,29 @@ Flutter Auto Localizer automates the entire i18n workflow: extract strings, tran
 
 ---
 
-## 🎬 Workflow overview
+## 🖥️ Extension UI Previews
 
-![Flutter Auto Localizer workflow](docs/images/flutter-auto-localizer-workflow.svg)
+The following visuals illustrate the main VS Code extension experiences represented by the source code.
 
-*Extract strings → Select target languages → Translate and sync ARB files → Generate localization setup.*
+### 1. Command Palette
+
+![Flutter Auto Localizer command palette preview](docs/images/command-palette-ui.svg)
+
+Shows the extension commands registered for string extraction, translation, page-by-page localization, batch processing, setup generation, status, and preview.
+
+### 2. Target Language Picker
+
+![Flutter Auto Localizer language picker preview](docs/images/language-picker-ui.svg)
+
+The picker groups existing translations separately from available languages. Existing locale files are detected from the project's `lib/l10n` directory and preselected.
+
+### 3. Processing Progress and Summary
+
+![Flutter Auto Localizer processing and summary preview](docs/images/processing-summary-ui.svg)
+
+Illustrates the progress/status experience and the summary of strings extracted, languages translated, files modified, and ARB files created or updated.
+
+> **Preview note:** These are conceptual VS Code UI illustrations derived from the extension source code. They are not screenshots captured from a running VS Code session. The displayed counts and locale examples are illustrative placeholders.
 
 ---
 

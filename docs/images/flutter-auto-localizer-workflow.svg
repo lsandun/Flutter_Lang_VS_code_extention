@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760">
+<defs><linearGradient id="v" x2="1" y2="1"><stop stop-color="#0e4a78"/><stop offset="1" stop-color="#1767a6"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-opacity=".12"/></filter></defs>
+<rect width="1440" height="760" fill="#f4f7fb"/><rect width="1440" height="140" fill="#102d43"/><text x="72" y="67" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#fff">Flutter Auto Localizer</text><text x="72" y="105" font-family="Arial,sans-serif" font-size="18" fill="#bbd4e8">VS Code extension • Flutter internationalization workflow</text>
+<rect x="70" y="185" width="1300" height="485" rx="24" fill="#fff" filter="url(#s)"/>
+<text x="110" y="235" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#1e3a50">From hard-coded strings to generated localization files</text>
+<g filter="url(#s)">
+<rect x="105" y="290" width="260" height="245" rx="18" fill="#eef5fb" stroke="#c8dced"/>
+<rect x="425" y="290" width="260" height="245" rx="18" fill="#edf7f3" stroke="#c5e5d7"/>
+<rect x="745" y="290" width="260" height="245" rx="18" fill="#fff6e9" stroke="#efd9b5"/>
+<rect x="1065" y="290" width="260" height="245" rx="18" fill="#f3effb" stroke="#d9cdec"/>
+</g>
+<g font-family="Arial,sans-serif">
+<circle cx="145" cy="333" r="23" fill="#1566a4"/><text x="145" y="341" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">1</text><text x="180" y="340" font-size="18" font-weight="700" fill="#1e4e75">Extract strings</text>
+<rect x="132" y="374" width="206" height="112" rx="10" fill="#122c40"/><text x="150" y="405" font-family="monospace" font-size="13" fill="#8ed0ff">Text('Welcome')</text><text x="150" y="433" font-family="monospace" font-size="13" fill="#d6e8f3">Text('Settings')</text><text x="150" y="461" font-family="monospace" font-size="13" fill="#d6e8f3">Text('Sign in')</text>
+<circle cx="465" cy="333" r="23" fill="#26865f"/><text x="465" y="341" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">2</text><text x="500" y="340" font-size="18" font-weight="700" fill="#236246">Choose languages</text>
+<rect x="452" y="374" width="206" height="112" rx="10" fill="#fff" stroke="#d6e8de"/><text x="472" y="404" font-size="14" fill="#294c3b">✓ English (en)</text><text x="472" y="432" font-size="14" fill="#294c3b">✓ Sinhala (si)</text><text x="472" y="460" font-size="14" fill="#294c3b">＋ Tamil (ta)</text>
+<circle cx="785" cy="333" r="23" fill="#b97823"/><text x="785" y="341" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">3</text><text x="820" y="340" font-size="18" font-weight="700" fill="#805015">Translate & sync</text>
+<rect x="772" y="374" width="206" height="112" rx="10" fill="#fff" stroke="#f0dfc4"/><text x="792" y="404" font-family="monospace" font-size="13" fill="#785422">app_en.arb</text><text x="792" y="432" font-family="monospace" font-size="13" fill="#785422">app_si.arb</text><text x="792" y="460" font-family="monospace" font-size="13" fill="#785422">app_ta.arb</text>
+<circle cx="1105" cy="333" r="23" fill="#7956a8"/><text x="1105" y="341" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">4</text><text x="1140" y="340" font-size="18" font-weight="700" fill="#5b4083">Generate setup</text>
+<rect x="1092" y="374" width="206" height="112" rx="10" fill="#fff" stroke="#e0d7ef"/><text x="1112" y="404" font-family="monospace" font-size="13" fill="#5a477d">l10n.yaml</text><text x="1112" y="432" font-family="monospace" font-size="13" fill="#5a477d">LocaleProvider</text><text x="1112" y="460" font-family="monospace" font-size="13" fill="#5a477d">LanguageSwitcher</text>
+</g>
+<g stroke="#7897ad" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M370 412 H412 M402 402 L412 412 L402 422"/><path d="M690 412 H732 M722 402 L732 412 L722 422"/><path d="M1010 412 H1052 M1042 402 L1052 412 L1042 422"/></g>
+<rect x="110" y="565" width="1220" height="64" rx="14" fill="#102d43"/><text x="720" y="605" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#fff">VS Code Commands • Ctrl + Shift + L: Extract   |   Ctrl + Shift + T: Translate   |   Batch processing & status report</text>
+<text x="720" y="720" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#64798a">Workflow visual derived from the extension source code — not a screenshot of the VS Code interface.</text>
+</svg>
